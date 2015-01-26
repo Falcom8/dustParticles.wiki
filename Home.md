@@ -4,7 +4,7 @@ Jquery plugin that generates a layer of dust motes .
 
 Example:
 
-$('body').particlesBackground(100, 0.5);
+$('body').dustParticles(100, 0.5);
 
 First parameter: number of particles.
 
